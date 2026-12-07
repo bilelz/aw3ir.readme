@@ -78,8 +78,8 @@ TP du jour
 
 - Dans votre répertoire, télécharger bootstrap & vuejs dans les répertoires `libs` et `css` :
   - boostrap : https://getbootstrap.com/docs/5.1/getting-started/download/
-  - vuejs : https://cdn.jsdelivr.net/npm/vue/dist/vue.js (enregistrer le fichier `vue.js`, Ctrl+S)
-    - cette version permet le debuggage via l’extension Chrome https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd
+  - vuejs 2.7 : https://cdn.jsdelivr.net/npm/vue/dist/vue.js (enregistrer le fichier `vue.js`, Ctrl+S)
+     - on utilise la version 2 de vuejs https://v2.vuejs.org/  
 
 Votre répertoire doit ressembler à ça:
 
